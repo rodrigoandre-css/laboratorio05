@@ -1,0 +1,104 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+
+#contenedor{
+    width: 90%;
+    border: 1px solid gray;
+    margin: 2% auto;
+    padding: 10px;
+
+}
+
+#cabecera{
+    height: 100px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+   
+
+}
+
+#titulo{
+    padding:5px;
+    width:30%
+
+}
+
+#menu{
+    width: 70%;
+    height: 10%;
+    align-items: center;
+    
+
+
+}
+#menu ul{
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+     flex-wrap: wrap;
+     list-style: none;
+
+}
+#menu ul li{
+    text-decoration: none;
+    margin-bottom: 20px;
+
+
+}
+#menu ul li a{
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+
+
+}
+#menu ul li a:hover{
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+#contenido{
+    border: 1px solid gray;
+    margin: 10px;
+    height: 300px;
+    overflow-y:scroll;
+
+}
+
+#contenido img{
+    width: 200px;
+    margin: 10px;
+
+}
+#peliculas{
+  
+    margin: 5px;
+    padding: 20px;
+
+}
+.films{
+    margin: 5px;
+    padding-left: 20px;
+    
+
+
+}
+.films h3{
+    padding: 5px;
+    color: blue;
+
+}
+.films ol li{
+    margin: 5px;
+
+}
+
